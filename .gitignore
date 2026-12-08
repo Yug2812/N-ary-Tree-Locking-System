@@ -1,0 +1,19 @@
+# Build files
+build/
+cmake-build-*/
+*.o
+*.out
+*.exe
+*.app
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Testing
+*.gcda
+*.gcno
+coverage/
